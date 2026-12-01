@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
 
       # Installs node and pnpm at the versions pinned in mise.toml.
-      - uses: jdx/mise-action@8418fedb1110381a0d3ba51a7a415d7c1b884550 # v5.2.2
+      - uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
         with:
           version: 2026.9.14
           install_args: "--locked node pnpm"
@@ -56,7 +56,7 @@ jobs:
           persist-credentials: false
 
       # buf is pinned in mise.toml; protoc-gen-es is a package devDependency.
-      - uses: jdx/mise-action@8418fedb1110381a0d3ba51a7a415d7c1b884550 # v5.2.2
+      - uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
         with:
           version: 2026.9.14
           install_args: "--locked node pnpm buf"
